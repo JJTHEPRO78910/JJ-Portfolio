@@ -1,0 +1,122 @@
+<!DOCTYPE html> 
+<html>
+    <head>
+        <title> Portfolio about JJ</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="https://kit.fontawesome.com/9ec75c7fc0.js" crossorigin="anonymous"></script>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <div id="header">
+            <div class="container">
+                <nav> 
+                    <img src="logo.png" alt="JJ" class="logo">
+                    <ul id="sidemenu"> 
+                        <li> <a href="#">  Home </a> </li>
+                        <li> <a href="#about">  About Me </a> </li>
+                        <li>  <a href="#services">  Services </a> </li>
+                        <li>  <a href="#contactme">  Contact Me </a> </li>
+                        <i class="fas fa-times" aria-hidden="true" onclick="closemenu()"></i>
+                    </ul> <i class="fas fa-bars" onclick="openmenu()"></i>
+                </nav>
+                <div class="header-text">
+                    <p> Leader</p>
+                    <h1> Hi, I'm <span> Joshua </span></h1>
+                </div>
+            </div>
+        </div>
+        <!--about-->
+        <div id="about"> 
+            <div class="container">
+                <div class="row">
+                    <div class="about-col-1"> 
+                        <img src="photo.png" alt="My Year 6 Teacher, me and my mum.">
+                    </div>
+                <div class="about-col-2"> 
+                    <h1 class="sub-titan"> About Me </h1>
+                    <p> I am Josh. Owner of Singapore Airlines PTFS and Co-owner of Ravers Airways. Now focusing on General Aviation and having a fleet of over 100 aircraft including the Airbus A330, A350, A380, Boeing 777 and 747. We are focusing on making luxury more affordable and exploring the world a better experience. With exquistiate dining in the air, fun sightseeing tours and exploring the culture around the world. Our team is also focusing on the programming side. </p>
+                    <div class="tab-titles"> 
+                        <p class="tab-links active-link" onclick="show('MF')"> Main Focus </p>
+                        <p class="tab-links" onclick="show('COF')"> Current Organisations Formed </p>
+                        <p class="tab-links" onclick="show('OI')"> Other Info </p>
+                    </div>
+                    <div class="tab-contents active-tab" id="MF"> 
+                        <ul>
+                            <li><span>Pilot Licences</span><br> Currently Holding: <br> Boeing 747, 787 Dreamliner and Airbus A330, A350 and A380 </li>
+                            <li><span>Programming</span><br> HTML <br> CSS <br> JS <br> Python</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents"  id="COF"> 
+                        <ul>
+                            <li><span> RavenArmy</span><br> Spy Intelligence and Army Defence <br> Reforming Britian and its Justice System <br> Making a Change for United Kingdom </li>
+                            <li><span> Ravers Transport UK </span><br> Focusing on: <br> Ravers Buses  <br> Ravers Ferries <br> Ravers Carriers <br> Ravers EU Abroad <br> Ravers Airways </li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents"  id="OI"> 
+                        <ul>
+                            <li><span>Aviation</span><br> Cheif in Airline Management <br> CEO of Singapore Airlines PTFS (Ownership just transferred.) </li>
+                            <li><span>RavenArmy</span><br> Combat Officer. Also working in RavenArmy Ammunition Department <br> Training future officers in RavenArmy Combat Department </li>
+                        </ul>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+        <!--services-->
+        <div id="services">
+            <div class="container">
+                 <h1 class="sub-title"> Services Available </h1>
+                 <div class="services-list"> 
+                    <div> 
+                        <i class="fa-solid fa-plane-departure"></i>
+                
+                <h2> Singapore Airlines PTFS </h2>
+                <h3> Book flights here! Discord and Roblox Account Required</h3>
+                    </div>
+                    <div> 
+                    <i class="fa-solid fa-person-military-rifle"></i>                
+                <h2> RavernArmy </h2>
+                <h3> Join now and lets make a change for Britian and reform its Justice System! </h3>
+                    </div>
+                    <div> 
+                        <i class="fa-solid fa-plane-arrival"></i>
+                
+                <h2> Ravers Airways </h2>
+                <h3> Get the luxurious experience on board with our top notch hospitality and more movies on our brand new Boeing 767-300! Now offering First Class and more destinations such as New York, Los Angles, San Diego, Tokyo, Chennai, Tiruchirappalli, Mumbai, Colombo and Dubai from London Heathrow and London Gatwick.</h3>
+                    </div>
+                 </div>
+            </div>
+        </div>
+        <!--contactme-->
+        <div id="contactme">
+            <div class="container">
+                <div class="row">
+                    <div class="contact-left"> 
+                        <h1 class="sub-title"> Contact Me</h1>
+                        <p> <i class="fa-solid fa-phone"></i> +44 7735 732067</p>
+                        <p> <i class="fa-solid fa-inbox"></i> joshuajekan@gmail.com</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                            <a href="#"><i class="fa-brands fa-discord"></i></a>
+                            <a href="#"><i class="fa-brands fa-snapchat"></i></a>
+                        </div>   
+                    </div>
+                    <div class="contact-right">
+                <form name="submit-to-google-sheet">
+                <input type="text" placeholder="Your Name" name="Name" required>
+                <input type="email" name="email" placeholder="Your email" required>
+                <textarea name="Message" placeholder="Your Message" rows="6"></textarea>
+                <button type="submit" class="btn btn2">Submit</button>
+                        </form>
+                    <span id="msg"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p> Copyright © Joshua Jekan </p>
+            </div>
+                <script src="script.js"></script>
+    </body>
+</html>
